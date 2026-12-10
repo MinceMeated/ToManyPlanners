@@ -15,7 +15,7 @@ class ViewType(Enum):
     INSPECT = "Inspect"
 
 
-#class Main:
+class Main:
     DECEMBER_START = date(2026, 12, 1)
     DECEMBER_END = date(2026, 12, 31)
     CALENDAR_START = date(2026, 11, 29)
@@ -75,12 +75,12 @@ class ViewType(Enum):
         )
         return [groceries, final_project, goal]
 
-    def sync_viewer(self):
-        self.viewer.all_items = self.item_list
-        self.viewer.current_date_range = self.current_date_range
-        self.viewer.view_mode = self.view_mode
-        self.viewer.current_inspecting_item = self.selected_item
-        self.viewer.month_label = "December"
+    #def sync_viewer(self):
+        #self.viewer.all_items = self.item_list
+        #self.viewer.current_date_range = self.current_date_range
+        #self.viewer.view_mode = self.view_mode
+        #self.viewer.current_inspecting_item = self.selected_item
+        #self.viewer.month_label = "December"
 
     def change_view(self):
         print("Change view mode: 1. Month  2. Week  3. Day")
