@@ -75,12 +75,12 @@ class Main:
         )
         return [groceries, final_project, goal]
 
-    #def sync_viewer(self):
-        #self.viewer.all_items = self.item_list
-        #self.viewer.current_date_range = self.current_date_range
-        #self.viewer.view_mode = self.view_mode
-        #self.viewer.current_inspecting_item = self.selected_item
-        #self.viewer.month_label = "December"
+    def sync_viewer(self):
+        self.viewer.all_items = self.item_list
+        self.viewer.current_date_range = self.current_date_range
+        self.viewer.view_mode = self.view_mode
+        self.viewer.current_inspecting_item = self.selected_item
+        self.viewer.month_label = "December"
 
     def change_view(self):
         print("Change view mode: 1. Month  2. Week  3. Day")
