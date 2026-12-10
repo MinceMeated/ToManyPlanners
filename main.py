@@ -15,7 +15,7 @@ class ViewType(Enum):
     INSPECT = "Inspect"
 
 
-class Main:
+#class Main:
     DECEMBER_START = date(2026, 12, 1)
     DECEMBER_END = date(2026, 12, 31)
     CALENDAR_START = date(2026, 11, 29)
